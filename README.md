@@ -1,3 +1,4 @@
+
 # Deep Learning Based Image Restoration for Remote Sensing Images
 
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
@@ -126,3 +127,7 @@ pip install -r requirements.txt
 ## 4. Citation & Reference
 
 - **NWPU-RESISC45 Paper**: Cheng, G., Han, J., & Lu, X. (2017). *Remote Sensing Image Scene Classification: Benchmark and State of the Art*. Proceedings of the IEEE, 105(10), 1865-1883. [https://doi.org/10.1109/JPROC.2017.2675998](https://doi.org/10.1109/JPROC.2017.2675998)
+
+# remote-sensing-image-restoration
+Deep Learning Based Image Restoration for Remote Sensing Images using CNN and U-Net
+
