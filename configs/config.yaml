@@ -1,0 +1,113 @@
+# Configuration for Deep Learning Based Image Restoration for Remote Sensing Images
+# Project: NWPU-RESISC45 Image Denoising Benchmark
+
+project:
+  name: "Deep Learning Based Image Restoration for Remote Sensing Images"
+  version: "1.0.0"
+  seed: 42
+
+dataset:
+  name: "NWPU-RESISC45"
+  source_repo: "timm/resisc45"
+  image_dimensions: [256, 256]
+  channels: 3
+  num_classes: 45
+  expected_total_images: 31500
+  split_ratio:
+    train: 0.70
+    validation: 0.15
+    test: 0.15
+
+paths:
+  raw_data_dir: "data/raw/NWPU-RESISC45"
+  raw_zip: "data/raw/NWPU-RESISC45.zip"
+  processed_dir: "data/processed"
+  manifest_csv: "data/processed/dataset_manifest.csv"
+  models_dir: "models"
+  outputs_eda_dir: "outputs/eda"
+  outputs_phase4_dir: "outputs/phase4"
+  outputs_phase5_dir: "outputs/phase5"
+  outputs_graphs_dir: "outputs/graphs"
+  outputs_restored_dir: "outputs/restored_images"
+  outputs_metrics_dir: "outputs/metrics"
+
+noise:
+  type: "gaussian"
+  seed: 42
+  clip_min: 0.0
+  clip_max: 255.0
+  available_levels:
+    - 10
+    - 25
+    - 50
+  levels:
+    low:
+      sigma: 10
+      description: "Low intensity sensor noise"
+    medium:
+      sigma: 25
+      description: "Moderate atmospheric / sensor grain"
+    high:
+      sigma: 50
+      description: "Severe degradation / poor satellite link"
+
+dataloader:
+  batch_size: 16
+  num_workers: 0 # Safe default for Windows multiprocessing; set to 2-4 on Linux/Kaggle
+  pin_memory: false
+  shuffle_train: true
+  shuffle_val: false
+  shuffle_test: false
+  default_sigma: 25
+
+preprocessing:
+  normalize_range: [0.0, 1.0]
+  augmentation:
+    enabled: true
+    horizontal_flip_prob: 0.5
+    vertical_flip_prob: 0.5
+    rot90_prob: 0.5
+
+models:
+  cnn:
+    name: "CNN_Denoiser"
+    in_channels: 3
+    out_channels: 3
+    num_filters: 64
+    num_layers: 7
+    residual: true
+    checkpoint_file: "models/cnn_best.pth"
+
+  unet:
+    name: "UNet_Denoiser"
+    in_channels: 3
+    out_channels: 3
+    init_features: 64
+    bilinear: false
+    residual: true
+    checkpoint_file: "models/unet_best.pth"
+
+training:
+  optimizer: "Adam"
+  learning_rate: 0.001 # Learning rate placeholder
+  weight_decay: 0.00001
+  loss_function: "MSE"
+  batch_size: 16
+  num_workers: 0
+  epochs: 40
+  early_stopping:
+    enabled: true
+    patience: 7
+    min_delta: 0.0001
+  device: "cuda" # Automatically falls back to cpu if cuda unavailable
+
+evaluation:
+  metrics:
+    - "PSNR"
+    - "SSIM"
+    - "MSE"
+    - "MAE"
+  noise_levels:
+    - 10
+    - 25
+    - 50

@@ -1,0 +1,100 @@
+{
+  "dataset_name": "NWPU-RESISC45",
+  "total_images": 31500,
+  "num_categories": 45,
+  "images_per_category": {
+    "airplane": 700,
+    "airport": 700,
+    "baseball_diamond": 700,
+    "basketball_court": 700,
+    "beach": 700,
+    "bridge": 700,
+    "chaparral": 700,
+    "church": 700,
+    "circular_farmland": 700,
+    "cloud": 700,
+    "commercial_area": 700,
+    "dense_residential": 700,
+    "desert": 700,
+    "forest": 700,
+    "freeway": 700,
+    "golf_course": 700,
+    "ground_track_field": 700,
+    "harbor": 700,
+    "industrial_area": 700,
+    "intersection": 700,
+    "island": 700,
+    "lake": 700,
+    "meadow": 700,
+    "medium_residential": 700,
+    "mobile_home_park": 700,
+    "mountain": 700,
+    "overpass": 700,
+    "palace": 700,
+    "parking_lot": 700,
+    "railway": 700,
+    "railway_station": 700,
+    "rectangular_farmland": 700,
+    "river": 700,
+    "roundabout": 700,
+    "runway": 700,
+    "sea_ice": 700,
+    "ship": 700,
+    "snowberg": 700,
+    "sparse_residential": 700,
+    "stadium": 700,
+    "storage_tank": 700,
+    "tennis_court": 700,
+    "terrace": 700,
+    "thermal_power_station": 700,
+    "wetland": 700
+  },
+  "spatial_dimensions": {
+    "widths": [
+      256
+    ],
+    "heights": [
+      256
+    ],
+    "channels": [
+      3
+    ]
+  },
+  "pixel_intensity": {
+    "global_min": 0,
+    "global_max": 255
+  },
+  "rgb_channel_means": {
+    "red": 93.84485403975229,
+    "green": 97.14925978112599,
+    "blue": 87.61147038680788
+  },
+  "rgb_channel_stds": {
+    "red": 37.05238644839643,
+    "green": 34.5714943993272,
+    "blue": 33.67048892798645
+  },
+  "brightness": {
+    "mean": 95.07531772141229,
+    "std": 30.266112583953696,
+    "min": 13.177688598632812,
+    "max": 235.30908203125,
+    "median": 90.84795379638672
+  },
+  "contrast": {
+    "mean": 34.946464848312225,
+    "std": 13.269252407644045,
+    "min": 3.2195788636475684,
+    "max": 94.5143600469427,
+    "median": 34.06248913120339
+  },
+  "sharpness": {
+    "mean": 1264.33759316078,
+    "std": 1268.3131240290681,
+    "min": 5.331572069786489,
+    "max": 17316.07930124458,
+    "median": 851.9718875539256,
+    "q25": 372.13837499631336,
+    "q75": 1742.354618128331
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "dataset_name": "NWPU-RESISC45",
+  "dataset_directory": "C:\\Users\\aksha\\OneDrive\\Desktop\\deeplearning\\data\\raw\\NWPU-RESISC45",
+  "summary": {
+    "num_categories": 45,
+    "expected_categories": 45,
+    "total_images": 31500,
+    "expected_total_images": 31500,
+    "corrupted_images_count": 0,
+    "dimension_mismatches_count": 0,
+    "color_mode_mismatches_count": 0,
+    "status": "PASSED"
+  },
+  "distributions": {
+    "dimensions": {
+      "256x256": 31500
+    },
+    "color_modes": {
+      "RGB": 31500
+    },
+    "file_extensions": {
+      ".jpg": 31500
+    }
+  },
+  "category_counts": {
+    "airplane": 700,
+    "airport": 700,
+    "baseball_diamond": 700,
+    "basketball_court": 700,
+    "beach": 700,
+    "bridge": 700,
+    "chaparral": 700,
+    "church": 700,
+    "circular_farmland": 700,
+    "cloud": 700,
+    "commercial_area": 700,
+    "dense_residential": 700,
+    "desert": 700,
+    "forest": 700,
+    "freeway": 700,
+    "golf_course": 700,
+    "ground_track_field": 700,
+    "harbor": 700,
+    "industrial_area": 700,
+    "intersection": 700,
+    "island": 700,
+    "lake": 700,
+    "meadow": 700,
+    "medium_residential": 700,
+    "mobile_home_park": 700,
+    "mountain": 700,
+    "overpass": 700,
+    "palace": 700,
+    "parking_lot": 700,
+    "railway": 700,
+    "railway_station": 700,
+    "rectangular_farmland": 700,
+    "river": 700,
+    "roundabout": 700,
+    "runway": 700,
+    "sea_ice": 700,
+    "ship": 700,
+    "snowberg": 700,
+    "sparse_residential": 700,
+    "stadium": 700,
+    "storage_tank": 700,
+    "tennis_court": 700,
+    "terrace": 700,
+    "thermal_power_station": 700,
+    "wetland": 700
+  },
+  "corrupted_images": [],
+  "dimension_mismatches": [],
+  "color_mode_mismatches": []
+}

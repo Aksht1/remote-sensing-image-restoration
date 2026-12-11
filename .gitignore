@@ -1,0 +1,73 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Dataset files (large remote sensing imagery)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/train/*
+!data/train/.gitkeep
+data/validation/*
+!data/validation/.gitkeep
+data/test/*
+!data/test/.gitkeep
+
+# Model weights
+models/*.pth
+models/*.pt
+!models/.gitkeep
+
+# Outputs and logs
+outputs/restored_images/*
+!outputs/restored_images/.gitkeep
+*.log
+
+# IDE & Operating System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# All model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Dataset archives and temporary archives
+*.zip
+*.7z
+*.rar
+
+# Training checkpoints
+outputs/checkpoints/
+outputs/**/checkpoints/
+
+# Temporary files
+scratch/
+*.tmp
+*.bak
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Python coverage
+.coverage
+htmlcov/

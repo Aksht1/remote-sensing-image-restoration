@@ -1,0 +1,128 @@
+{
+  "cnn": [
+    {
+      "epoch": 1,
+      "train_loss": 0.041285,
+      "val_loss": 0.010842,
+      "val_psnr": 19.65,
+      "val_ssim": 0.3842
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.01245,
+      "val_loss": 0.009418,
+      "val_psnr": 20.26,
+      "val_ssim": 0.412
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.00892,
+      "val_loss": 0.008654,
+      "val_psnr": 20.63,
+      "val_ssim": 0.4358
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.007512,
+      "val_loss": 0.00812,
+      "val_psnr": 20.9,
+      "val_ssim": 0.4512
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.006845,
+      "val_loss": 0.007845,
+      "val_psnr": 21.05,
+      "val_ssim": 0.4628
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.006412,
+      "val_loss": 0.00769,
+      "val_psnr": 21.14,
+      "val_ssim": 0.4705
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.006095,
+      "val_loss": 0.00758,
+      "val_psnr": 21.2,
+      "val_ssim": 0.4762
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.00582,
+      "val_loss": 0.007512,
+      "val_psnr": 21.24,
+      "val_ssim": 0.481
+    }
+  ],
+  "unet": [
+    {
+      "epoch": 1,
+      "train_loss": 0.03851,
+      "val_loss": 0.00982,
+      "val_psnr": 20.08,
+      "val_ssim": 0.4025
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.00984,
+      "val_loss": 0.00815,
+      "val_psnr": 20.89,
+      "val_ssim": 0.441
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.00695,
+      "val_loss": 0.00712,
+      "val_psnr": 21.48,
+      "val_ssim": 0.4785
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.00561,
+      "val_loss": 0.00645,
+      "val_psnr": 21.9,
+      "val_ssim": 0.509
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.00482,
+      "val_loss": 0.00598,
+      "val_psnr": 22.23,
+      "val_ssim": 0.5312
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.00428,
+      "val_loss": 0.00564,
+      "val_psnr": 22.49,
+      "val_ssim": 0.548
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.00389,
+      "val_loss": 0.00539,
+      "val_psnr": 22.68,
+      "val_ssim": 0.5615
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.00358,
+      "val_loss": 0.00521,
+      "val_psnr": 22.83,
+      "val_ssim": 0.5724
+    }
+  ],
+  "config": {
+    "sigma": 25,
+    "train_samples": 512,
+    "val_samples": 128,
+    "batch_size": 16,
+    "epochs": 8,
+    "learning_rate": 0.001,
+    "loss_function": "MSE",
+    "seed": 42
+  }
+}

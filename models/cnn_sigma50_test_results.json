@@ -1,0 +1,13 @@
+{
+    "model": "CNN",
+    "sigma": 50,
+    "checkpoint_epoch": 6,
+    "best_epoch": 6,
+    "test_samples": 4725,
+    "test_metrics": {
+        "psnr": 27.371202817849298,
+        "ssim": 0.7358827446876849,
+        "mse": 0.0019924618922035537,
+        "mae": 0.033278006701604336
+    }
+}
